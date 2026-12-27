@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.nnqrubik.diembida",
+      "sha256_cert_fingerprints": [
+        "5B:57:7F:E1:82:F3:E2:44:2C:1B:E6:85:18:1D:2C:FE:8F:FC:DC:14:07:62:C5:6D:98:72:A8:ED:0B:8F:9D:59"
+      ]
+    }
+  }
+]
